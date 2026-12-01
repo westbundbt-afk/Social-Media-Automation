@@ -8,8 +8,8 @@
   "country": "Belgium",
   "language": "French",
   "timezone": "Europe/Brussels",
-  "scheduled_local": "2026-11-26T07:00:00+01:00",
-  "scheduled_utc": "2026-11-26T06:00:00+00:00",
+  "scheduled_local": "2026-12-01T06:00:00+01:00",
+  "scheduled_utc": "2026-12-01T05:00:00+00:00",
   "image": "manual_2026-11-22_thu.jpg",
   "caption": "manual_2026-11-22_thu.txt",
   "review": "approved",
@@ -21,7 +21,7 @@
     "attempts": 0,
     "done": false,
     "stopped": false,
-    "missed": true,
+    "missed": false,
     "posted_at": null
   },
   "source": "manual"
