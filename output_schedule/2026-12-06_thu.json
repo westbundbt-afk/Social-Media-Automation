@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-06",
+  "slot": "thu",
+  "product_name": "Gray Baby Carrier(GBC)",
+  "arabic_variant": false,
+  "day": "Thursday",
+  "city": "Rotterdam",
+  "country": "Netherlands",
+  "language": "Dutch",
+  "timezone": "Europe/Amsterdam",
+  "scheduled_local": "2026-12-10T07:00:00+01:00",
+  "scheduled_utc": "2026-12-10T06:00:00+00:00",
+  "image": "modeled_Gray_Baby_Carrier_1.jpg",
+  "caption": "modeled_Gray_Baby_Carrier_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

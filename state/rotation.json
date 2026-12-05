@@ -2,10 +2,6 @@
   "products": {
     "cycle": 1,
     "remaining": [
-      "LED Beauty Mask(LBM)",
-      "Gray Stroller Organizer(GSO)",
-      "Gray Baby Carrier(GBC)",
-      "Inflatable Baby Seat(IBS)",
       "Breathable Baby CarrierM(BCM)",
       "Blue Stroller Cup Holder(Btray)",
       "Baby Sculpting Device(BSM)",
@@ -17,17 +13,21 @@
     ],
     "done": [
       "Baby Stroller Organizer(BSO)",
-      "Breathable Baby Carrier(BBC)"
+      "Breathable Baby Carrier(BBC)",
+      "LED Beauty Mask(LBM)",
+      "Gray Stroller Organizer(GSO)",
+      "Gray Baby Carrier(GBC)",
+      "Inflatable Baby Seat(IBS)"
     ],
     "recent": [
-      "Breast Pumps(BP)",
-      "Gray stroller cup holder(Gtray)",
-      "Breathable Baby CarrierM(BCM)",
-      "Detachable Cup Holder(DCH)",
       "Blue Stroller Cup Holder(Btray)",
       "Baby Sculpting Device(BSM)",
       "Baby Stroller Organizer(BSO)",
-      "Breathable Baby Carrier(BBC)"
+      "Breathable Baby Carrier(BBC)",
+      "LED Beauty Mask(LBM)",
+      "Gray Stroller Organizer(GSO)",
+      "Gray Baby Carrier(GBC)",
+      "Inflatable Baby Seat(IBS)"
     ]
   },
   "batches": {
@@ -67,6 +67,14 @@
       ],
       "tips": [
         "Healthy Nails for the Family"
+      ]
+    },
+    "2026-12-06": {
+      "products": [
+        "LED Beauty Mask(LBM)",
+        "Gray Stroller Organizer(GSO)",
+        "Gray Baby Carrier(GBC)",
+        "Inflatable Baby Seat(IBS)"
       ]
     }
   },

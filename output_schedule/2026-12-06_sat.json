@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-06",
+  "slot": "sat",
+  "product_name": "Gray Stroller Organizer(GSO)",
+  "arabic_variant": false,
+  "day": "Saturday",
+  "city": "Brisbane",
+  "country": "Australia",
+  "language": "English",
+  "timezone": "Australia/Brisbane",
+  "scheduled_local": "2026-12-12T07:00:00+10:00",
+  "scheduled_utc": "2026-12-11T21:00:00+00:00",
+  "image": "modeled_Gray_Stroller_Organizer_1.jpg",
+  "caption": "modeled_Gray_Stroller_Organizer_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

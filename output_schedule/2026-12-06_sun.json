@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-06",
+  "slot": "sun",
+  "product_name": "Inflatable Baby Seat(IBS)",
+  "arabic_variant": true,
+  "day": "Sunday",
+  "city": "Sharjah",
+  "country": "United Arab Emirates",
+  "language": "Arabic",
+  "timezone": "Asia/Dubai",
+  "scheduled_local": "2026-12-13T07:00:00+04:00",
+  "scheduled_utc": "2026-12-13T03:00:00+00:00",
+  "image": "modeled_Inflatable_Baby_Seat_ARABIC_1.jpg",
+  "caption": "modeled_Inflatable_Baby_Seat_ARABIC_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}
