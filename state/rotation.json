@@ -2,10 +2,6 @@
   "products": {
     "cycle": 1,
     "remaining": [
-      "Breathable Baby CarrierM(BCM)",
-      "Blue Stroller Cup Holder(Btray)",
-      "Baby Sculpting Device(BSM)",
-      "Automatic Nail Clipper(ENC)",
       "Baby Nail File(BNF)",
       "Detachable Cup Holder(DCH)",
       "Gray stroller cup holder(Gtray)",
@@ -17,17 +13,21 @@
       "LED Beauty Mask(LBM)",
       "Gray Stroller Organizer(GSO)",
       "Gray Baby Carrier(GBC)",
-      "Inflatable Baby Seat(IBS)"
-    ],
-    "recent": [
+      "Inflatable Baby Seat(IBS)",
+      "Breathable Baby CarrierM(BCM)",
       "Blue Stroller Cup Holder(Btray)",
       "Baby Sculpting Device(BSM)",
-      "Baby Stroller Organizer(BSO)",
-      "Breathable Baby Carrier(BBC)",
+      "Automatic Nail Clipper(ENC)"
+    ],
+    "recent": [
       "LED Beauty Mask(LBM)",
       "Gray Stroller Organizer(GSO)",
       "Gray Baby Carrier(GBC)",
-      "Inflatable Baby Seat(IBS)"
+      "Inflatable Baby Seat(IBS)",
+      "Breathable Baby CarrierM(BCM)",
+      "Blue Stroller Cup Holder(Btray)",
+      "Baby Sculpting Device(BSM)",
+      "Automatic Nail Clipper(ENC)"
     ]
   },
   "batches": {
@@ -76,12 +76,22 @@
         "Gray Baby Carrier(GBC)",
         "Inflatable Baby Seat(IBS)"
       ]
+    },
+    "2026-12-13": {
+      "products": [
+        "Breathable Baby CarrierM(BCM)",
+        "Blue Stroller Cup Holder(Btray)",
+        "Baby Sculpting Device(BSM)",
+        "Automatic Nail Clipper(ENC)"
+      ],
+      "tips": [
+        "Summer Outings with Baby"
+      ]
     }
   },
   "tips": {
     "cycle": 0,
     "remaining": [
-      "Summer Outings with Baby",
       "Stress-Free Nail Care",
       "Snack Time on the Go",
       "Pumping Made Easier",
@@ -95,11 +105,13 @@
     ],
     "done": [
       "Baby Sitting Practice",
-      "Healthy Nails for the Family"
+      "Healthy Nails for the Family",
+      "Summer Outings with Baby"
     ],
     "recent": [
       "Baby Sitting Practice",
-      "Healthy Nails for the Family"
+      "Healthy Nails for the Family",
+      "Summer Outings with Baby"
     ]
   }
 }
