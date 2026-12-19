@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-20",
+  "slot": "tue",
+  "product_name": "Baby Nail File(BNF)",
+  "arabic_variant": false,
+  "day": "Tuesday",
+  "city": "New York",
+  "country": "USA",
+  "language": "English",
+  "timezone": "America/New_York",
+  "scheduled_local": "2026-12-22T07:00:00-05:00",
+  "scheduled_utc": "2026-12-22T12:00:00+00:00",
+  "image": "modeled_Baby_Nail_File_1.jpg",
+  "caption": "modeled_Baby_Nail_File_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

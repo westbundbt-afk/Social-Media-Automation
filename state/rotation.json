@@ -1,12 +1,7 @@
 {
   "products": {
     "cycle": 1,
-    "remaining": [
-      "Baby Nail File(BNF)",
-      "Detachable Cup Holder(DCH)",
-      "Gray stroller cup holder(Gtray)",
-      "Breast Pumps(BP)"
-    ],
+    "remaining": [],
     "done": [
       "Baby Stroller Organizer(BSO)",
       "Breathable Baby Carrier(BBC)",
@@ -17,17 +12,21 @@
       "Breathable Baby CarrierM(BCM)",
       "Blue Stroller Cup Holder(Btray)",
       "Baby Sculpting Device(BSM)",
-      "Automatic Nail Clipper(ENC)"
+      "Automatic Nail Clipper(ENC)",
+      "Baby Nail File(BNF)",
+      "Detachable Cup Holder(DCH)",
+      "Gray stroller cup holder(Gtray)",
+      "Breast Pumps(BP)"
     ],
     "recent": [
-      "LED Beauty Mask(LBM)",
-      "Gray Stroller Organizer(GSO)",
-      "Gray Baby Carrier(GBC)",
-      "Inflatable Baby Seat(IBS)",
       "Breathable Baby CarrierM(BCM)",
       "Blue Stroller Cup Holder(Btray)",
       "Baby Sculpting Device(BSM)",
-      "Automatic Nail Clipper(ENC)"
+      "Automatic Nail Clipper(ENC)",
+      "Baby Nail File(BNF)",
+      "Detachable Cup Holder(DCH)",
+      "Gray stroller cup holder(Gtray)",
+      "Breast Pumps(BP)"
     ]
   },
   "batches": {
@@ -86,6 +85,14 @@
       ],
       "tips": [
         "Summer Outings with Baby"
+      ]
+    },
+    "2026-12-20": {
+      "products": [
+        "Baby Nail File(BNF)",
+        "Detachable Cup Holder(DCH)",
+        "Gray stroller cup holder(Gtray)",
+        "Breast Pumps(BP)"
       ]
     }
   },

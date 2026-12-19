@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-20",
+  "slot": "sat",
+  "product_name": "Detachable Cup Holder(DCH)",
+  "arabic_variant": false,
+  "day": "Saturday",
+  "city": "Bristol",
+  "country": "UK",
+  "language": "English",
+  "timezone": "Europe/London",
+  "scheduled_local": "2026-12-26T07:00:00+00:00",
+  "scheduled_utc": "2026-12-26T07:00:00+00:00",
+  "image": "modeled_Detachable_Cup_Holder_2.jpg",
+  "caption": "modeled_Detachable_Cup_Holder_2.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}
