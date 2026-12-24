@@ -10,9 +10,9 @@
   "timezone": "Europe/Rome",
   "scheduled_local": "2026-12-24T07:00:00+01:00",
   "scheduled_utc": "2026-12-24T06:00:00+00:00",
-  "image": "modeled_Gray_stroller_cup_holder_2.jpg",
-  "caption": "modeled_Gray_stroller_cup_holder_2.txt",
-  "review": "pending",
+  "image": "manual_2026-12-20_thu.jpg",
+  "caption": "manual_2026-12-20_thu.txt",
+  "review": "approved",
   "regenerations": 0,
   "publish": {
     "facebook": false,
@@ -23,5 +23,6 @@
     "stopped": false,
     "missed": false,
     "posted_at": null
-  }
+  },
+  "source": "manual"
 }
