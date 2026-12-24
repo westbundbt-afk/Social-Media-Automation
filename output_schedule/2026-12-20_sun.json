@@ -10,9 +10,9 @@
   "timezone": "Asia/Riyadh",
   "scheduled_local": "2026-12-27T07:00:00+03:00",
   "scheduled_utc": "2026-12-27T04:00:00+00:00",
-  "image": "modeled_Breast_Pumps_ARABIC_1.jpg",
-  "caption": "modeled_Breast_Pumps_ARABIC_1.txt",
-  "review": "pending",
+  "image": "manual_2026-12-20_sun.jpg",
+  "caption": "manual_2026-12-20_sun.txt",
+  "review": "approved",
   "regenerations": 0,
   "publish": {
     "facebook": false,
@@ -23,5 +23,6 @@
     "stopped": false,
     "missed": false,
     "posted_at": null
-  }
+  },
+  "source": "manual"
 }
