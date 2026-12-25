@@ -18,9 +18,9 @@
     "facebook": false,
     "instagram_feed": true,
     "threads": false,
-    "attempts": 2,
+    "attempts": 3,
     "done": false,
-    "stopped": false,
+    "stopped": true,
     "missed": false,
     "posted_at": null
   },
