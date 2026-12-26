@@ -16,9 +16,9 @@
   "regenerations": 0,
   "publish": {
     "facebook": false,
-    "instagram_feed": false,
+    "instagram_feed": true,
     "threads": false,
-    "attempts": 0,
+    "attempts": 1,
     "done": false,
     "stopped": false,
     "missed": false,
