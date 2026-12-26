@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-27",
+  "slot": "sat",
+  "product_name": "Inflatable Baby Seat(IBS)",
+  "arabic_variant": false,
+  "day": "Saturday",
+  "city": "Manchester",
+  "country": "UK",
+  "language": "English",
+  "timezone": "Europe/London",
+  "scheduled_local": "2027-01-02T07:00:00+00:00",
+  "scheduled_utc": "2027-01-02T07:00:00+00:00",
+  "image": "modeled_Inflatable_Baby_Seat_2.jpg",
+  "caption": "modeled_Inflatable_Baby_Seat_2.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

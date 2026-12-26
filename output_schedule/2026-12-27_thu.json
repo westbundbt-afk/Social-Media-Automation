@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-27",
+  "slot": "thu",
+  "product_name": "Breathable Baby Carrier(BBC)",
+  "arabic_variant": false,
+  "day": "Thursday",
+  "city": "Nice",
+  "country": "France",
+  "language": "French",
+  "timezone": "Europe/Paris",
+  "scheduled_local": "2026-12-31T07:00:00+01:00",
+  "scheduled_utc": "2026-12-31T06:00:00+00:00",
+  "image": "modeled_Breathable_Baby_Carrier_4.jpg",
+  "caption": "modeled_Breathable_Baby_Carrier_4.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

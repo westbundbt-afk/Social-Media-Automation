@@ -1,32 +1,33 @@
 {
   "products": {
-    "cycle": 1,
-    "remaining": [],
-    "done": [
-      "Baby Stroller Organizer(BSO)",
-      "Breathable Baby Carrier(BBC)",
+    "cycle": 2,
+    "remaining": [
       "LED Beauty Mask(LBM)",
-      "Gray Stroller Organizer(GSO)",
-      "Gray Baby Carrier(GBC)",
-      "Inflatable Baby Seat(IBS)",
-      "Breathable Baby CarrierM(BCM)",
+      "Baby Stroller Organizer(BSO)",
       "Blue Stroller Cup Holder(Btray)",
-      "Baby Sculpting Device(BSM)",
       "Automatic Nail Clipper(ENC)",
-      "Baby Nail File(BNF)",
       "Detachable Cup Holder(DCH)",
       "Gray stroller cup holder(Gtray)",
-      "Breast Pumps(BP)"
+      "Breast Pumps(BP)",
+      "Baby Sculpting Device(BSM)",
+      "Baby Nail File(BNF)",
+      "Breathable Baby CarrierM(BCM)"
+    ],
+    "done": [
+      "Gray Stroller Organizer(GSO)",
+      "Inflatable Baby Seat(IBS)",
+      "Breathable Baby Carrier(BBC)",
+      "Gray Baby Carrier(GBC)"
     ],
     "recent": [
-      "Breathable Baby CarrierM(BCM)",
-      "Blue Stroller Cup Holder(Btray)",
-      "Baby Sculpting Device(BSM)",
-      "Automatic Nail Clipper(ENC)",
       "Baby Nail File(BNF)",
       "Detachable Cup Holder(DCH)",
       "Gray stroller cup holder(Gtray)",
-      "Breast Pumps(BP)"
+      "Breast Pumps(BP)",
+      "Gray Stroller Organizer(GSO)",
+      "Inflatable Baby Seat(IBS)",
+      "Breathable Baby Carrier(BBC)",
+      "Gray Baby Carrier(GBC)"
     ]
   },
   "batches": {
@@ -93,6 +94,14 @@
         "Detachable Cup Holder(DCH)",
         "Gray stroller cup holder(Gtray)",
         "Breast Pumps(BP)"
+      ]
+    },
+    "2026-12-27": {
+      "products": [
+        "Gray Stroller Organizer(GSO)",
+        "Inflatable Baby Seat(IBS)",
+        "Breathable Baby Carrier(BBC)",
+        "Gray Baby Carrier(GBC)"
       ]
     }
   },

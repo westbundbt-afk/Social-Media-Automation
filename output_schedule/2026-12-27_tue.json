@@ -1,0 +1,27 @@
+{
+  "batch_id": "2026-12-27",
+  "slot": "tue",
+  "product_name": "Gray Stroller Organizer(GSO)",
+  "arabic_variant": false,
+  "day": "Tuesday",
+  "city": "Miami",
+  "country": "USA",
+  "language": "English",
+  "timezone": "America/New_York",
+  "scheduled_local": "2026-12-29T07:00:00-05:00",
+  "scheduled_utc": "2026-12-29T12:00:00+00:00",
+  "image": "modeled_Gray_Stroller_Organizer_2.jpg",
+  "caption": "modeled_Gray_Stroller_Organizer_2.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}
