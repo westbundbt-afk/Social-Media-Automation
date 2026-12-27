@@ -33,6 +33,7 @@ from captions import caption_problems, extract_caption  # extract_caption is re-
 # ==========================================
 META_ACCESS_TOKEN = os.environ.get("META_ACCESS_TOKEN")
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID")
+FB_PAGE_ACCESS_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN")
 IG_USER_ID = os.environ.get("IG_USER_ID")
 THREADS_ACCESS_TOKEN = os.environ.get("THREADS_ACCESS_TOKEN")
 THREADS_USER_ID = os.environ.get("THREADS_USER_ID")
@@ -183,14 +184,60 @@ def poll_container_status(container_id: str, platform: str, token: str, max_retr
 # Each publisher function RETURNS True/False instead of only printing,
 # so the caller can decide whether it's safe to delete the source files.
 
+def facebook_page_token():
+    """Use a Page-scoped token without changing the working Instagram token.
+    Never print token values or a response containing them.
+    """
+    candidate = FB_PAGE_ACCESS_TOKEN or META_ACCESS_TOKEN
+    headers = {"Authorization": f"Bearer {candidate}"}
+    try:
+        identity = requests.get(f"{GRAPH_BASE}/me", headers=headers,
+                                params={"fields": "id"}, timeout=30).json()
+        if str(identity.get("id")) == str(FB_PAGE_ID):
+            return candidate
+        if FB_PAGE_ACCESS_TOKEN:
+            print("     ❌ FB_PAGE_ACCESS_TOKEN does not identify the configured Facebook Page.")
+            return None
+        # Existing Meta token may be a user token. Find only the configured Page.
+        params = {"fields": "id,access_token,tasks", "limit": 100}
+        for _ in range(10):
+            result = requests.get(f"{GRAPH_BASE}/me/accounts", headers=headers,
+                                  params=params, timeout=30).json()
+            for page in result.get("data", []):
+                if str(page.get("id")) != str(FB_PAGE_ID):
+                    continue
+                token = page.get("access_token")
+                if not token:
+                    break
+                page_identity = requests.get(f"{GRAPH_BASE}/me",
+                    headers={"Authorization": f"Bearer {token}"},
+                    params={"fields": "id"}, timeout=30).json()
+                if str(page_identity.get("id")) == str(FB_PAGE_ID):
+                    return token
+                break
+            paging = result.get("paging", {})
+            after = paging.get("cursors", {}).get("after")
+            if not paging.get("next") or not after:
+                break
+            params["after"] = after
+    except Exception:
+        print("     ❌ Facebook Page token verification failed.")
+        return None
+    print("     ❌ Cannot resolve the configured Page. Set FB_PAGE_ACCESS_TOKEN to a Page token with publishing permission.")
+    return None
+
+
 def post_to_facebook(image_url: str, caption: str) -> bool:
     """Upload the photo unpublished, then create a normal feed post with it attached,
     so it shows up in the Page's posts (not only in the Photos section)."""
     print("  -> Posting to Facebook Page...")
+    token = facebook_page_token()
+    if not token:
+        return False
     try:
         upload = requests.post(
             f"{GRAPH_BASE}/{FB_PAGE_ID}/photos",
-            data={"url": image_url, "published": "false", "access_token": META_ACCESS_TOKEN},
+            data={"url": image_url, "published": "false", "access_token": token},
             timeout=60,
         ).json()
         if "id" not in upload:
@@ -202,7 +249,7 @@ def post_to_facebook(image_url: str, caption: str) -> bool:
             data={
                 "message": caption,
                 "attached_media": json.dumps([{"media_fbid": upload["id"]}]),
-                "access_token": META_ACCESS_TOKEN,
+                "access_token": token,
             },
             timeout=30,
         ).json()
