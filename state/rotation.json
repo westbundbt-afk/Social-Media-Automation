@@ -2,10 +2,6 @@
   "products": {
     "cycle": 2,
     "remaining": [
-      "LED Beauty Mask(LBM)",
-      "Baby Stroller Organizer(BSO)",
-      "Blue Stroller Cup Holder(Btray)",
-      "Automatic Nail Clipper(ENC)",
       "Detachable Cup Holder(DCH)",
       "Gray stroller cup holder(Gtray)",
       "Breast Pumps(BP)",
@@ -17,17 +13,21 @@
       "Gray Stroller Organizer(GSO)",
       "Inflatable Baby Seat(IBS)",
       "Breathable Baby Carrier(BBC)",
-      "Gray Baby Carrier(GBC)"
+      "Gray Baby Carrier(GBC)",
+      "LED Beauty Mask(LBM)",
+      "Baby Stroller Organizer(BSO)",
+      "Blue Stroller Cup Holder(Btray)",
+      "Automatic Nail Clipper(ENC)"
     ],
     "recent": [
-      "Baby Nail File(BNF)",
-      "Detachable Cup Holder(DCH)",
-      "Gray stroller cup holder(Gtray)",
-      "Breast Pumps(BP)",
       "Gray Stroller Organizer(GSO)",
       "Inflatable Baby Seat(IBS)",
       "Breathable Baby Carrier(BBC)",
-      "Gray Baby Carrier(GBC)"
+      "Gray Baby Carrier(GBC)",
+      "LED Beauty Mask(LBM)",
+      "Baby Stroller Organizer(BSO)",
+      "Blue Stroller Cup Holder(Btray)",
+      "Automatic Nail Clipper(ENC)"
     ]
   },
   "batches": {
@@ -103,12 +103,22 @@
         "Breathable Baby Carrier(BBC)",
         "Gray Baby Carrier(GBC)"
       ]
+    },
+    "2027-01-03": {
+      "products": [
+        "LED Beauty Mask(LBM)",
+        "Baby Stroller Organizer(BSO)",
+        "Blue Stroller Cup Holder(Btray)",
+        "Automatic Nail Clipper(ENC)"
+      ],
+      "tips": [
+        "Stress-Free Nail Care"
+      ]
     }
   },
   "tips": {
     "cycle": 0,
     "remaining": [
-      "Stress-Free Nail Care",
       "Snack Time on the Go",
       "Pumping Made Easier",
       "Baby Carrier Selecting Tips",
@@ -122,12 +132,14 @@
     "done": [
       "Baby Sitting Practice",
       "Healthy Nails for the Family",
-      "Summer Outings with Baby"
+      "Summer Outings with Baby",
+      "Stress-Free Nail Care"
     ],
     "recent": [
       "Baby Sitting Practice",
       "Healthy Nails for the Family",
-      "Summer Outings with Baby"
+      "Summer Outings with Baby",
+      "Stress-Free Nail Care"
     ]
   }
 }

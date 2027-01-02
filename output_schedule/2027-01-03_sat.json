@@ -1,0 +1,27 @@
+{
+  "batch_id": "2027-01-03",
+  "slot": "sat",
+  "product_name": "Baby Stroller Organizer(BSO)",
+  "arabic_variant": false,
+  "day": "Saturday",
+  "city": "Adelaide",
+  "country": "Australia",
+  "language": "English",
+  "timezone": "Australia/Adelaide",
+  "scheduled_local": "2027-01-09T07:00:00+10:30",
+  "scheduled_utc": "2027-01-08T20:30:00+00:00",
+  "image": "modeled_Baby_Stroller_Organizer_1.jpg",
+  "caption": "modeled_Baby_Stroller_Organizer_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "2027-01-03",
+  "slot": "wed",
+  "product_name": "Parenting Tips: Stress-Free Nail Care",
+  "arabic_variant": false,
+  "day": "Wednesday",
+  "city": "Perth",
+  "country": "Australia",
+  "language": "English",
+  "timezone": "Australia/Perth",
+  "scheduled_local": "2027-01-06T07:00:00+08:00",
+  "scheduled_utc": "2027-01-05T23:00:00+00:00",
+  "image": "modeled_Parenting_Tips_Stress_Free_Nail_Care_1.jpg",
+  "caption": "modeled_Parenting_Tips_Stress_Free_Nail_Care_1.txt",
+  "review": "pending",
+  "regenerations": 0,
+  "publish": {
+    "facebook": false,
+    "instagram_feed": false,
+    "threads": false,
+    "attempts": 0,
+    "done": false,
+    "stopped": false,
+    "missed": false,
+    "posted_at": null
+  },
+  "post_type": "tips",
+  "tips_topic": "Stress-Free Nail Care",
+  "text_check": "passed"
+}
